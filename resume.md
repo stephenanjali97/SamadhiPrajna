@@ -1,0 +1,46 @@
+# Anjali Stephen
+
+Bengaluru, Karnataka · stephenanjali@gmail.com
+
+LinkedIn: www.linkedin.com/in/anjali-stephen-899457bb · GitHub: github.com/stephenanjali97/SamadhiPrajna · Kaggle: kaggle.com/samadhiprajna · Portfolio: stephenanjali97.github.io
+
+## Summary
+
+Chemistry graduate from St. Stephen's College building a career in data science, driven by an interest in research, continuous learning and work that contributes to society. Quick to learn and apply new tools. Seeking an entry-level data role.
+
+## Education
+
+**BSc (Hons) Chemistry**, St. Stephen's College, New Delhi
+April 2015 – March 2018 · CGPA 7.743 (73.6%)
+
+**IBM Data Science Professional Certificate**, Coursera
+In progress
+
+## Skills
+
+**Technical:** Python, Jupyter, RStudio, Git, GitHub, HTML5, CSS, LaTeX
+
+**Professional:** Research, critical reading, communication, organization
+
+## Projects
+
+**Wine Chemistry Analysis**
+
+- Classified 178 wines into three grape cultivars from 13 chemical measurements.
+- Compared logistic regression and a random forest with 5-fold cross-validation (about 98% accuracy, confirmed with repeated cross-validation and a label-shuffle test) and identified flavanoids, color intensity and proline as the key measurements.
+- Python, pandas, scikit-learn, matplotlib, seaborn.
+
+**Predicting Diabetes Progression**
+
+- Predicted one-year disease progression for 442 patients from ten baseline variables and compared five models.
+- A linear model performed best: R-squared of about 0.48 under repeated cross-validation and an average error of 41 points, against 66 for guessing the average.
+- Python, pandas, scikit-learn, matplotlib, seaborn.
+
+## Independent Study
+
+**Self-directed learning in data science**, 2018 – present
+Python and R for data analysis, Git/GitHub for version control, and coursework toward the IBM Data Science Professional Certificate.
+
+## Languages
+
+English (professional) · Hindi (bilingual) · Malayalam (native) · French (elementary, A2)
