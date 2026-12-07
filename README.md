@@ -27,4 +27,4 @@ python analysis.py
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anjali-stephen-899457bb) · [Kaggle](https://www.kaggle.com/samadhiprajna) · stephenanjali@gmail.com
+[Portfolio](https://stephenanjali97.github.io/SamadhiPrajna/) · [LinkedIn](https://www.linkedin.com/in/anjali-stephen-899457bb) · [Kaggle](https://www.kaggle.com/samadhiprajna) · [stephenanjali@gmail.com](mailto:stephenanjali@gmail.com)
