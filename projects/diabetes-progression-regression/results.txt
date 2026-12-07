@@ -1,0 +1,48 @@
+Patients: 442, baseline variables: 10
+Missing values: 0
+
+Progression score (target) summary:
+count    442.0
+mean     152.1
+std       77.1
+min       25.0
+25%       87.0
+50%      140.5
+75%      211.5
+max      346.0
+
+Correlation of each baseline variable with progression:
+bmi    0.59
+s5     0.57
+bp     0.44
+s4     0.43
+s6     0.38
+s1     0.21
+age    0.19
+s2     0.17
+sex    0.04
+s3    -0.39
+
+Model comparison (5-fold cross-validation on the training set, R-squared):
+  Baseline (always predict the average): -0.036 (+/- 0.032)
+  Linear regression: 0.461 (+/- 0.085)
+  Ridge regression: 0.459 (+/- 0.084)
+  Random forest: 0.382 (+/- 0.108)
+  Gradient boosting: 0.380 (+/- 0.106)
+
+Best model by cross-validation: Linear regression
+Held-out test R-squared: 0.485
+Held-out test average error: 41.5 points
+(Always guessing the average would be off by 65.5 points)
+
+Ridge regression coefficients (on standardised variables):
+s5     28.9
+bmi    25.2
+bp     18.1
+s2     15.3
+s4     11.3
+age     2.3
+s6      1.4
+s3      0.4
+sex   -11.4
+s1    -32.4

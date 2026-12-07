@@ -2,7 +2,9 @@
 
 > *Given clinical parameters about a patient, can we predict whether or not they have heart disease?*
 
-An end-to-end binary classification project, following a six-step machine learning framework: problem definition, data, evaluation, features, modelling and experimentation.
+> **Coursework:** this notebook follows Daniel Bourke's [Zero to Mastery ML](https://github.com/mrdbourke/zero-to-mastery-ml) course. The notebook text is the course author's. It is kept here as learning notes, not as an original project.
+
+An end-to-end binary classification walkthrough, following a six-step machine learning framework: problem definition, data, evaluation, features, modelling and experimentation.
 
 **Notebook:** [`end-to-end-heart-disease-classification.ipynb`](end-to-end-heart-disease-classification.ipynb)
 
