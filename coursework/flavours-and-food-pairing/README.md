@@ -2,7 +2,9 @@
 
 > *Given the list of ingredients in a recipe, can we predict which cuisine it comes from?*
 
-A multi-class classification project using a decision tree to tell Korean, Japanese, Chinese, Thai and Indian recipes apart from their ingredients alone.
+> **Coursework:** based on a lab from the IBM Data Science Professional Certificate (Coursera), using the course's recipes dataset. It is kept here as learning notes, not as an original project.
+
+A multi-class classification exercise using a decision tree to tell Korean, Japanese, Chinese, Thai and Indian recipes apart from their ingredients alone.
 
 **Notebook:** [`flavours-and-food-pairing.ipynb`](flavours-and-food-pairing.ipynb)
 

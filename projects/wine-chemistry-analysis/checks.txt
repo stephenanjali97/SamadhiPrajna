@@ -1,0 +1,8 @@
+1. Repeated cross-validation (5 folds x 10 repeats, all 178 wines)
+   Logistic regression: mean accuracy 0.983, worst fold 0.944, best fold 1.000
+   Random forest: mean accuracy 0.979, worst fold 0.889, best fold 1.000
+
+2. Label-shuffle test (100 shuffles, logistic regression)
+   Accuracy with real labels:     0.983
+   Accuracy with shuffled labels: 0.347 on average (best of 100: 0.444)
+   p-value: 0.010

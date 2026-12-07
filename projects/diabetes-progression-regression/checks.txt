@@ -1,0 +1,6 @@
+1. Repeated cross-validation (5 folds x 10 repeats, all 442 patients), R-squared
+   Linear regression: mean 0.482, worst fold 0.323, best fold 0.608
+   Random forest: mean 0.435, worst fold 0.281, best fold 0.595
+
+2. Linear regression on 50 different random 75/25 splits, test R-squared
+   mean 0.472, middle 90% of splits between 0.390 and 0.541
