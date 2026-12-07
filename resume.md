@@ -51,7 +51,7 @@ In progress
 **Flavours and Food Pairing** (based on an IBM Data Science Professional Certificate lab)
 
 - Predicted a recipe's cuisine (Korean, Japanese, Chinese, Thai or Indian) from which ingredients it uses.
-- Cleaned and standardized a recipe dataset with pandas, profiled each cuisine's signature ingredients, and trained a decision tree evaluated on a balanced held-out test set; cumin and roasted sesame seed were the strongest signals.
+- Cleaned 57,691 recipes with pandas and profiled each cuisine's signature ingredients. Compared a decision tree, random forest and logistic regression with cross-validation; a class-balanced logistic regression raised held-out test accuracy from 60% (decision tree) to 76%, with cumin, lemongrass, seaweed and roasted sesame seed among the strongest signals.
 - Python, pandas, scikit-learn, matplotlib. [Notebook](https://github.com/stephenanjali97/SamadhiPrajna/blob/main/coursework/flavours-and-food-pairing/flavours-and-food-pairing.ipynb)
 
 ## Independent Study

@@ -88,6 +88,11 @@ p{margin:0}
 .project figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
 .project .limits{margin-top:1.25rem;padding:.9rem 1rem;border-left:3px solid var(--mark);background:var(--accent-soft);font-size:.95rem}
 .project .tools{margin-top:1rem;font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.project .links{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;margin-top:1rem}
+.project .nb{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1rem;border:1px solid var(--accent);border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:600;text-decoration:none}
+.project .nb:hover{background:var(--accent);color:var(--surface)}
+.project .nb:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.project .links .tools{margin-top:0}
 @media (max-width:640px){.project .cols{grid-template-columns:1fr}.project{padding:1.1rem}}
 </style>
 <section class="projects" id="projects">
@@ -171,7 +176,7 @@ p{margin:0}
         </div>
       </div>
       <p class="limits">Limits: this is a small, clean teaching dataset, so near-perfect scores are expected. With 45 test wines, one or two misses would move the score by several points, so I trust the repeated cross-validation figures more.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/wine-chemistry-analysis">Code and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/projects/wine-chemistry-analysis/wine-chemistry-analysis.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/wine-chemistry-analysis">Code and README on GitHub</a></p></div>
     </article>
 
     <article class="project">
@@ -206,7 +211,7 @@ p{margin:0}
         <figure><img src="img/diabetes-correlations.png" alt="Horizontal bar chart of each baseline variable's correlation with progression. BMI and s5 are highest; s3 is negative." width="1050" height="675"><figcaption>How each baseline variable moves with progression.</figcaption></figure>
       </div>
       <p class="limits">Limits: an R² near 0.5 explains about half the variation. That is useful for practice, not accurate enough for decisions about a single patient. Several blood variables are strongly correlated, so their individual coefficients are not reliable on their own.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/diabetes-progression-regression">Code and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/projects/diabetes-progression-regression/diabetes-progression-regression.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/diabetes-progression-regression">Code and README on GitHub</a></p></div>
     </article>
     <article class="project">
       <span class="num">Project 3 · based on the Zero To Mastery machine learning course</span>
@@ -242,7 +247,7 @@ p{margin:0}
         <figure><img src="img/heart-coefficients.png" alt="Bar chart of logistic regression coefficients for 13 clinical features. Chest pain type and slope are the largest positive values; sex, thal, ca and exang are the largest negative values." width="1198" height="1048"><figcaption>Logistic regression coefficients: which measurements push the prediction up or down.</figcaption></figure>
       </div>
       <p class="limits">Limits: 303 patients is a small sample, and the 61-patient test set means one or two patients move the accuracy by a few points. The coefficients come from unscaled features, so their sizes are not directly comparable. This is a modelling exercise, not a diagnostic tool.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/heart-disease-classification">Notebook and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/coursework/heart-disease-classification/end-to-end-heart-disease-classification.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/heart-disease-classification">Code and README on GitHub</a></p></div>
     </article>
 
     <article class="project">
@@ -255,28 +260,31 @@ p{margin:0}
           <ul>
             <li>Cleaned 57,691 recipes, each flagged for 383 ingredients: merged country and cuisine names, dropped cuisines with 50 recipes or fewer, encoded ingredients as 0 or 1.</li>
             <li>Profiled each cuisine by the share of its recipes that use each ingredient.</li>
-            <li>Trained a decision tree on Korean, Japanese, Chinese, Thai and Indian recipes and tested it on a balanced held-out set of 30 recipes per cuisine.</li>
+            <li>Trained a decision tree on Korean, Japanese, Chinese, Thai and Indian recipes, held out 30 recipes per cuisine as a test set, and found it overfit.</li>
+            <li>Compared five models with cross-validation, scored by macro F1 so every cuisine counts equally, then tested the best one once on the held-out recipes.</li>
           </ul>
         </div>
         <div>
           <h4>What I found</h4>
           <ul>
-            <li>Cumin is the single most telling ingredient: the tree splits on it first, and recipes with cumin are overwhelmingly Indian, with some Thai.</li>
-            <li>Roasted sesame seed points strongly to Korean cooking; fish, soy sauce, starch and yogurt also separate the cuisines.</li>
-            <li>The tree beats guessing comfortably but overfits, and the training data has far more Korean recipes than Thai or Japanese ones.</li>
+            <li>A class-balanced logistic regression reached 76% on the held-out recipes, up from 60% for the decision tree. A balanced random forest scored the same in cross-validation, so I don't claim either is better.</li>
+            <li>Each cuisine has signature ingredients: cumin, yogurt and cardamom for Indian; lemongrass and coconut for Thai; seaweed and sake for Japanese; roasted sesame seed for Korean; star anise for Chinese.</li>
+            <li>Indian is the easiest cuisine to recognise (28 of 30 test recipes) and Japanese the hardest (16 of 30), most often mixed up with Chinese.</li>
           </ul>
         </div>
       </div>
       <div class="stats">
-        <div class="stat"><b>57,691</b><span>Recipes cleaned</span></div>
-        <div class="stat"><b>383</b><span>Ingredients per recipe</span></div>
-        <div class="stat"><b>5</b><span>Cuisines modelled, 20% by chance</span></div>
+        <div class="stat"><b>76%</b><span>Test accuracy, logistic regression (20% by chance)</span></div>
+        <div class="stat"><b>60% → 76%</b><span>Decision tree vs improved model, same test recipes</span></div>
+        <div class="stat"><b>0.78</b><span>Macro F1, 5-fold cross-validation</span></div>
+        <div class="stat"><b>57,691</b><span>Recipes cleaned, 383 ingredients each</span></div>
       </div>
       <div class="figs">
-        <figure><img src="img/flavours-tree.png" alt="Depth-3 decision tree. The root splits on cumin. Without cumin, roasted sesame seed leads to Korean; with cumin, the tree splits on fish and then soy sauce or yogurt to separate Indian from Thai." width="1600" height="773"><figcaption>A depth-3 decision tree: each split asks whether one ingredient is in the recipe.</figcaption></figure>
+        <figure style="grid-column:1/-1"><img src="img/flavours-tree.png" alt="Depth-3 decision tree. The root splits on cumin. Without cumin, roasted sesame seed leads to Korean; with cumin, the tree splits on fish and then soy sauce or yogurt to separate Indian from Thai." width="1600" height="773"><figcaption>A depth-3 decision tree: each split asks whether one ingredient is in the recipe. Cumin comes first.</figcaption></figure>
+        <figure style="grid-column:1/-1"><img src="img/flavours-signatures.png" alt="Five bar charts, one per cuisine, of the logistic regression coefficients for the eight ingredients that most strongly point to it. Indian is led by cumin, yogurt and cardamom; Thai by lemongrass, peanut butter and coconut; Japanese by seaweed, sake and barley; Korean by roasted sesame seed; Chinese by starch and star anise." width="3580" height="937"><figcaption>Ingredients that most strongly point to each cuisine, from the logistic regression.</figcaption></figure>
       </div>
-      <p class="limits">Limits: ingredients are only present or absent, with no quantities or cooking methods. The cuisine labels come from recipe websites and are uneven in size. A single decision tree overfits; tuning its depth, weighting the classes or using a random forest would be the next step.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/flavours-and-food-pairing">Notebook and README on GitHub</a></p>
+      <p class="limits">Limits: ingredients are only present or absent, with no quantities or cooking methods. The cuisine labels come from recipe websites and are uneven in size. With 30 test recipes per cuisine, the cross-validated figures are the steadier guide.</p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/coursework/flavours-and-food-pairing/flavours-and-food-pairing.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/flavours-and-food-pairing">Code and README on GitHub</a></p></div>
     </article>
   </div>
 </section>
