@@ -1,6 +1,6 @@
-# SamadhiPrajna
 
-Data science projects and learning notes by Anjali Stephen. I trained as a chemist (BSc Hons, St. Stephen's College) and I am building a career in data analysis and data science.
+
+I trained as a chemist (BSc Hons, St. Stephen's College) and I am building a career in data analysis and data science.
 
 ## Projects
 
