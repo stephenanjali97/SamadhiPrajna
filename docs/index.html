@@ -88,6 +88,11 @@ p{margin:0}
 .project figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
 .project .limits{margin-top:1.25rem;padding:.9rem 1rem;border-left:3px solid var(--mark);background:var(--accent-soft);font-size:.95rem}
 .project .tools{margin-top:1rem;font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.project .links{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;margin-top:1rem}
+.project .nb{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1rem;border:1px solid var(--accent);border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:600;text-decoration:none}
+.project .nb:hover{background:var(--accent);color:var(--surface)}
+.project .nb:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.project .links .tools{margin-top:0}
 @media (max-width:640px){.project .cols{grid-template-columns:1fr}.project{padding:1.1rem}}
 </style>
 <section class="projects" id="projects">
@@ -171,7 +176,7 @@ p{margin:0}
         </div>
       </div>
       <p class="limits">Limits: this is a small, clean teaching dataset, so near-perfect scores are expected. With 45 test wines, one or two misses would move the score by several points, so I trust the repeated cross-validation figures more.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/wine-chemistry-analysis">Code and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/projects/wine-chemistry-analysis/wine-chemistry-analysis.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/wine-chemistry-analysis">Code and README on GitHub</a></p></div>
     </article>
 
     <article class="project">
@@ -206,7 +211,7 @@ p{margin:0}
         <figure><img src="img/diabetes-correlations.png" alt="Horizontal bar chart of each baseline variable's correlation with progression. BMI and s5 are highest; s3 is negative." width="1050" height="675"><figcaption>How each baseline variable moves with progression.</figcaption></figure>
       </div>
       <p class="limits">Limits: an R² near 0.5 explains about half the variation. That is useful for practice, not accurate enough for decisions about a single patient. Several blood variables are strongly correlated, so their individual coefficients are not reliable on their own.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/diabetes-progression-regression">Code and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/projects/diabetes-progression-regression/diabetes-progression-regression.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/diabetes-progression-regression">Code and README on GitHub</a></p></div>
     </article>
     <article class="project">
       <span class="num">Project 3 · based on the Zero To Mastery machine learning course</span>
@@ -242,7 +247,7 @@ p{margin:0}
         <figure><img src="img/heart-coefficients.png" alt="Bar chart of logistic regression coefficients for 13 clinical features. Chest pain type and slope are the largest positive values; sex, thal, ca and exang are the largest negative values." width="1198" height="1048"><figcaption>Logistic regression coefficients: which measurements push the prediction up or down.</figcaption></figure>
       </div>
       <p class="limits">Limits: 303 patients is a small sample, and the 61-patient test set means one or two patients move the accuracy by a few points. The coefficients come from unscaled features, so their sizes are not directly comparable. This is a modelling exercise, not a diagnostic tool.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/heart-disease-classification">Notebook and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/coursework/heart-disease-classification/end-to-end-heart-disease-classification.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/heart-disease-classification">Code and README on GitHub</a></p></div>
     </article>
 
     <article class="project">
@@ -279,7 +284,7 @@ p{margin:0}
         <figure style="grid-column:1/-1"><img src="img/flavours-signatures.png" alt="Five bar charts, one per cuisine, of the logistic regression coefficients for the eight ingredients that most strongly point to it. Indian is led by cumin, yogurt and cardamom; Thai by lemongrass, peanut butter and coconut; Japanese by seaweed, sake and barley; Korean by roasted sesame seed; Chinese by starch and star anise." width="3580" height="937"><figcaption>Ingredients that most strongly point to each cuisine, from the logistic regression.</figcaption></figure>
       </div>
       <p class="limits">Limits: ingredients are only present or absent, with no quantities or cooking methods. The cuisine labels come from recipe websites and are uneven in size. With 30 test recipes per cuisine, the cross-validated figures are the steadier guide.</p>
-      <p class="tools">Python · pandas · NumPy · matplotlib · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/flavours-and-food-pairing">Notebook and README on GitHub</a></p>
+      <div class="links"><a class="nb" href="https://github.com/stephenanjali97/SamadhiPrajna/blob/main/coursework/flavours-and-food-pairing/flavours-and-food-pairing.ipynb">Open the Jupyter notebook</a><p class="tools">Python · pandas · NumPy · matplotlib · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/flavours-and-food-pairing">Code and README on GitHub</a></p></div>
     </article>
   </div>
 </section>
