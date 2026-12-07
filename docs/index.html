@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anjali Stephen Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a lab-notebook column. One reading column, evidence beside each claim. */
+:root{--bg:#f4f7f8;--surface:#ffffff;--ink:#14212b;--muted:#51636f;--line:#d5dee2;--accent:#0b6b73;--accent-soft:#dff0f1;--mark:#b4571c;
+--display:"Fraunces",Georgia,serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a20;--surface:#16252d;--ink:#e6eef1;--muted:#9db0ba;--line:#2a3d47;--accent:#5cc4cc;--accent-soft:#17353b;--mark:#f0a36a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a20;--surface:#16252d;--ink:#e6eef1;--muted:#9db0ba;--line:#2a3d47;--accent:#5cc4cc;--accent-soft:#17353b;--mark:#f0a36a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--accent)}a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;line-height:1.15;margin:0}
+p{margin:0}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:.75rem 2rem;align-items:center;justify-content:space-between;padding-top:1rem;padding-bottom:1rem}
+.top .name{font-family:var(--display);font-weight:600;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-family:var(--mono);font-size:.85rem}
+.top nav a{color:var(--muted);text-decoration:none;padding:.25rem 0}
+.top nav a:hover{color:var(--accent);text-decoration:underline}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#top">Anjali Stephen</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:3.5rem 0 3rem}
+.hero .tag{font-family:var(--mono);font-size:.85rem;color:var(--mark);letter-spacing:.02em;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,5.2vw,3.25rem);max-width:20ch}
+.hero .lede{max-width:40rem;margin-top:1.25rem;color:var(--muted);font-size:1.15rem}
+.hero .facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem;padding:0;list-style:none}
+.hero .facts li{font-family:var(--mono);font-size:.8rem;background:var(--accent-soft);color:var(--accent);padding:.35rem .7rem;border-radius:4px}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="tag">Open to entry-level data roles · Bengaluru</p>
+    <h1>A chemist's habits, applied to data.</h1>
+    <p class="lede">I studied Chemistry at St. Stephen's College and now work with data in Python. I like questions where I can check the answer against what I know about the real world, and say plainly how far the numbers can be trusted.</p>
+    <ul class="facts" aria-label="At a glance">
+      <li>BSc (Hons) Chemistry</li>
+      <li>Python · pandas · scikit-learn</li>
+      <li>IBM Data Science Certificate, in progress</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.projects{padding:1rem 0 3rem}
+.sec-title{font-size:1.75rem;margin-bottom:.4rem}
+.sec-sub{color:var(--muted);max-width:40rem;margin-bottom:2rem}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.5rem;margin-bottom:1.75rem}
+.project .num{font-family:var(--mono);font-size:.8rem;color:var(--mark)}
+.project h3{font-size:1.5rem;margin:.35rem 0 .75rem}
+.project .q{font-weight:500;max-width:44rem}
+.project .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;margin-top:1.25rem}
+.project h4{font-family:var(--mono);font-size:.8rem;font-weight:500;color:var(--accent);margin:0 0 .5rem;text-transform:uppercase;letter-spacing:.04em}
+.project ul{margin:0;padding-left:1.1rem}
+.project li{margin-bottom:.45rem}
+.project .stats{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin:1.25rem 0 0;padding:1rem 0 0;border-top:1px solid var(--line)}
+.project .stat{min-width:8rem}
+.project .stat b{display:block;font-family:var(--display);font-size:1.6rem;font-variant-numeric:tabular-nums}
+.project .stat span{font-size:.85rem;color:var(--muted)}
+.project .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-top:1.25rem}
+.project figure{margin:0}
+.project figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.project figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
+.project .limits{margin-top:1.25rem;padding:.9rem 1rem;border-left:3px solid var(--mark);background:var(--accent-soft);font-size:.95rem}
+.project .tools{margin-top:1rem;font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+@media (max-width:640px){.project .cols{grid-template-columns:1fr}.project{padding:1.1rem}}
+</style>
+<section class="projects" id="projects">
+  <div class="wrap">
+    <h2 class="sec-title">Projects</h2>
+    <p class="sec-sub">Four analyses on public datasets: explore, model, test on data the model has not seen, and report the limits. Projects 3 and 4 started from course material, and each says which course.</p>
+
+    <article class="project">
+      <span class="num">Project 1</span>
+      <h3>Wine Chemistry Analysis</h3>
+      <p class="q">Can the chemistry of a wine tell us which grape cultivar it came from?</p>
+      <div class="cols">
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Explored 178 wines with 13 chemical measurements each, across three cultivars.</li>
+            <li>Ranked the measurements by how well each separates the cultivars on its own.</li>
+            <li>Compared logistic regression and a random forest, then tested once on 45 held-out wines.</li>
+            <li>Re-checked the result with repeated cross-validation and a label-shuffle test.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li>Flavanoids, OD280/OD315 and proline separate the cultivars best. Cultivar 3 has about 0.8 flavanoids against about 3.0 for Cultivar 1.</li>
+            <li>The random forest relies most on flavanoids, color intensity and proline.</li>
+            <li>Both models score about 98% when checked across all 178 wines, so I do not claim either is better.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>98.3%</b><span>Logistic regression, repeated cross-validation</span></div>
+        <div class="stat"><b>97.9%</b><span>Random forest, repeated cross-validation</span></div>
+        <div class="stat"><b>35%</b><span>Accuracy when the labels are shuffled</span></div>
+      </div>
+      <div class="figs">
+        <figure><img src="img/wine-separation.png" alt="Box plots of flavanoids, OD280/OD315 and proline for the three wine cultivars. Cultivar 3 is lowest in flavanoids and OD280/OD315; Cultivar 1 is highest in proline." width="1500" height="520"><figcaption>The three measurements that best tell the cultivars apart.</figcaption></figure>
+        <figure><img src="img/wine-importance.png" alt="Horizontal bar chart of random forest feature importance for 13 wine measurements, led by flavanoids, color intensity and proline." width="1200" height="900"><figcaption>What the random forest relies on most.</figcaption></figure>
+      </div>
+      <style>
+      .demo{margin-top:1.25rem;padding:1.1rem 1.25rem;border:1px solid var(--line);border-radius:6px}
+      .demo-note{font-size:.9rem;color:var(--muted);margin-bottom:1rem;max-width:44rem}
+      .demo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem}
+      .demo label{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:.15rem}
+      .demo output{font-family:var(--mono);font-variant-numeric:tabular-nums}
+      .demo input[type=range]{width:100%;margin:0 0 1rem;accent-color:var(--accent)}
+      .demo .row{display:grid;grid-template-columns:5.5rem 1fr 3.2rem;align-items:center;gap:.6rem;margin-bottom:.6rem;font-size:.9rem}
+      .demo .track{height:.9rem;background:var(--accent-soft);border-radius:3px;overflow:hidden}
+      .demo .fill{height:100%;width:0;background:var(--accent);transition:width .15s}
+      .demo .pct{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+      .demo .verdict{font-weight:600;margin-top:.9rem}
+      .demo .presets{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+      .demo button{font:inherit;font-size:.85rem;padding:.4rem .75rem;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:4px;cursor:pointer}
+      .demo button:hover{background:var(--accent-soft)}
+      .demo button:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+      @media (max-width:640px){.demo-grid{grid-template-columns:1fr}}
+      </style>
+      <div class="demo" id="wine-demo">
+        <h4>Try it: which cultivar is this wine?</h4>
+        <p class="demo-note">A smaller model that uses only three of the 13 measurements. It scores 94.7% in repeated cross-validation, below the full model, so treat this as a way to see the pattern and not as the best predictor.</p>
+        <div class="demo-grid">
+          <div>
+            <label for="d-flav">Flavanoids <output id="o-flav">2.98</output></label>
+            <input id="d-flav" type="range" min="0.3" max="5.1" step="0.05" value="2.98">
+            <label for="d-col">Color intensity <output id="o-col">5.4</output></label>
+            <input id="d-col" type="range" min="1.2" max="13" step="0.1" value="5.4">
+            <label for="d-pro">Proline <output id="o-pro">1095</output></label>
+            <input id="d-pro" type="range" min="270" max="1700" step="5" value="1095">
+          </div>
+          <div aria-live="polite">
+            <div class="row"><span>Cultivar 1</span><div class="track"><div class="fill" id="f0"></div></div><span class="pct" id="p0">0%</span></div>
+            <div class="row"><span>Cultivar 2</span><div class="track"><div class="fill" id="f1"></div></div><span class="pct" id="p1">0%</span></div>
+            <div class="row"><span>Cultivar 3</span><div class="track"><div class="fill" id="f2"></div></div><span class="pct" id="p2">0%</span></div>
+            <p class="verdict" id="verdict"></p>
+          </div>
+        </div>
+        <div class="presets" role="group" aria-label="Typical wines">
+          <button type="button" data-v="2.98,5.4,1095">Typical Cultivar 1</button>
+          <button type="button" data-v="2.03,2.9,495">Typical Cultivar 2</button>
+          <button type="button" data-v="0.68,7.55,625">Typical Cultivar 3</button>
+        </div>
+      </div>
+      <p class="limits">Limits: this is a small, clean teaching dataset, so near-perfect scores are expected. With 45 test wines, one or two misses would move the score by several points, so I trust the repeated cross-validation figures more.</p>
+      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/wine-chemistry-analysis">Code and README on GitHub</a></p>
+    </article>
+
+    <article class="project">
+      <span class="num">Project 2</span>
+      <h3>Predicting Diabetes Progression</h3>
+      <p class="q">How much of a patient's disease progression after one year can be predicted from ten baseline measurements?</p>
+      <div class="cols">
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Analysed 442 patients with ten baseline variables and a one-year progression score.</li>
+            <li>Compared five approaches, including a "guess the average" baseline, with 5-fold cross-validation.</li>
+            <li>Tested the best model once on 25% of patients held out from training.</li>
+            <li>Checked that result across 50 different random splits and repeated cross-validation.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li>BMI, the serum variable s5 and blood pressure move most closely with progression.</li>
+            <li>A simple linear model beat the random forest and gradient boosting. With 442 patients, the flexible models had more to overfit than to gain.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>0.48</b><span>R², linear model, repeated cross-validation</span></div>
+        <div class="stat"><b>0.39 to 0.54</b><span>Test R² range across 50 random splits</span></div>
+        <div class="stat"><b>41 vs 66</b><span>Average error: model vs guessing the mean</span></div>
+      </div>
+      <div class="figs">
+        <figure><img src="img/diabetes-predicted.png" alt="Scatter plot of predicted against actual progression for test patients, clustered loosely around the diagonal line." width="820" height="820"><figcaption>Predicted against actual progression on unseen patients.</figcaption></figure>
+        <figure><img src="img/diabetes-correlations.png" alt="Horizontal bar chart of each baseline variable's correlation with progression. BMI and s5 are highest; s3 is negative." width="1050" height="675"><figcaption>How each baseline variable moves with progression.</figcaption></figure>
+      </div>
+      <p class="limits">Limits: an R² near 0.5 explains about half the variation. That is useful for practice, not accurate enough for decisions about a single patient. Several blood variables are strongly correlated, so their individual coefficients are not reliable on their own.</p>
+      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/projects/diabetes-progression-regression">Code and README on GitHub</a></p>
+    </article>
+    <article class="project">
+      <span class="num">Project 3 · based on the Zero To Mastery machine learning course</span>
+      <h3>Heart Disease Classification</h3>
+      <p class="q">Given clinical measurements about a patient, can we predict whether they have heart disease?</p>
+      <div class="cols">
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Explored 303 patients with 13 clinical measurements, such as chest pain type, maximum heart rate and exercise-induced angina.</li>
+            <li>Compared logistic regression, k-nearest neighbours and a random forest, then tuned them with randomized and grid search.</li>
+            <li>Evaluated the best model with a ROC curve, a confusion matrix and cross-validated precision, recall and F1.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li>Tuned logistic regression did best, ahead of the random forest (86.9%) and k-nearest neighbours (75.4%).</li>
+            <li>It catches about 93% of patients who do have heart disease, the mistake that matters most here.</li>
+            <li>Chest pain type and the slope of the exercise ST segment push predictions towards disease; sex, exercise-induced angina and the number of major vessels push away.</li>
+            <li>The project's own target of 95% accuracy was not reached.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>88.5%</b><span>Test accuracy, tuned logistic regression</span></div>
+        <div class="stat"><b>85%</b><span>Accuracy, 5-fold cross-validation</span></div>
+        <div class="stat"><b>0.92</b><span>Area under the ROC curve</span></div>
+        <div class="stat"><b>0.93</b><span>Recall, cross-validated</span></div>
+      </div>
+      <div class="figs">
+        <figure><img src="img/heart-roc.png" alt="ROC curve for the tuned logistic regression on the test set, rising steeply towards the top left corner, with an area under the curve of 0.92." width="896" height="883"><figcaption>ROC curve on the 61 test patients (AUC 0.92).</figcaption></figure>
+        <figure><img src="img/heart-coefficients.png" alt="Bar chart of logistic regression coefficients for 13 clinical features. Chest pain type and slope are the largest positive values; sex, thal, ca and exang are the largest negative values." width="1198" height="1048"><figcaption>Logistic regression coefficients: which measurements push the prediction up or down.</figcaption></figure>
+      </div>
+      <p class="limits">Limits: 303 patients is a small sample, and the 61-patient test set means one or two patients move the accuracy by a few points. The coefficients come from unscaled features, so their sizes are not directly comparable. This is a modelling exercise, not a diagnostic tool.</p>
+      <p class="tools">Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/heart-disease-classification">Notebook and README on GitHub</a></p>
+    </article>
+
+    <article class="project">
+      <span class="num">Project 4 · based on an IBM Data Science Professional Certificate lab</span>
+      <h3>Flavours and Food Pairing</h3>
+      <p class="q">Can the ingredients in a recipe tell us which cuisine it comes from?</p>
+      <div class="cols">
+        <div>
+          <h4>What I did</h4>
+          <ul>
+            <li>Cleaned 57,691 recipes, each flagged for 383 ingredients: merged country and cuisine names, dropped cuisines with 50 recipes or fewer, encoded ingredients as 0 or 1.</li>
+            <li>Profiled each cuisine by the share of its recipes that use each ingredient.</li>
+            <li>Trained a decision tree on Korean, Japanese, Chinese, Thai and Indian recipes and tested it on a balanced held-out set of 30 recipes per cuisine.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What I found</h4>
+          <ul>
+            <li>Cumin is the single most telling ingredient: the tree splits on it first, and recipes with cumin are overwhelmingly Indian, with some Thai.</li>
+            <li>Roasted sesame seed points strongly to Korean cooking; fish, soy sauce, starch and yogurt also separate the cuisines.</li>
+            <li>The tree beats guessing comfortably but overfits, and the training data has far more Korean recipes than Thai or Japanese ones.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>57,691</b><span>Recipes cleaned</span></div>
+        <div class="stat"><b>383</b><span>Ingredients per recipe</span></div>
+        <div class="stat"><b>5</b><span>Cuisines modelled, 20% by chance</span></div>
+      </div>
+      <div class="figs">
+        <figure><img src="img/flavours-tree.png" alt="Depth-3 decision tree. The root splits on cumin. Without cumin, roasted sesame seed leads to Korean; with cumin, the tree splits on fish and then soy sauce or yogurt to separate Indian from Thai." width="1600" height="773"><figcaption>A depth-3 decision tree: each split asks whether one ingredient is in the recipe.</figcaption></figure>
+      </div>
+      <p class="limits">Limits: ingredients are only present or absent, with no quantities or cooking methods. The cuisine labels come from recipe websites and are uneven in size. A single decision tree overfits; tuning its depth, weighting the classes or using a random forest would be the next step.</p>
+      <p class="tools">Python · pandas · NumPy · matplotlib · scikit-learn · <a href="https://github.com/stephenanjali97/SamadhiPrajna/tree/main/coursework/flavours-and-food-pairing">Notebook and README on GitHub</a></p>
+    </article>
+  </div>
+</section>
+
+<style>
+.skills{padding:1rem 0 3rem}
+.skills .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.25rem;margin-top:1.5rem}
+.skills .box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.25rem}
+.skills h3{font-size:1.05rem;margin-bottom:.6rem}
+.skills ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.skills li{font-family:var(--mono);font-size:.8rem;border:1px solid var(--line);padding:.25rem .55rem;border-radius:4px}
+.skills .learning li{border-style:dashed;color:var(--muted)}
+</style>
+<section class="skills" id="skills">
+  <div class="wrap">
+    <h2 class="sec-title">Skills</h2>
+    <div class="grid">
+      <div class="box"><h3>Working with now</h3><ul><li>Python</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>matplotlib</li><li>seaborn</li><li>Jupyter</li><li>R / RStudio</li><li>Git &amp; GitHub</li></ul></div>
+      <div class="box"><h3>Also used</h3><ul><li>HTML5</li><li>CSS</li><li>LaTeX</li></ul></div>
+      <div class="box learning"><h3>Learning next</h3><ul><li>SQL</li><li>IBM Data Science Certificate</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{padding:1rem 0 3rem}
+.about .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:2rem;margin-top:1.25rem}
+.about dl{margin:0}
+.about dt{font-family:var(--mono);font-size:.8rem;color:var(--accent);text-transform:uppercase;letter-spacing:.04em;margin-top:1rem}
+.about dt:first-child{margin-top:0}
+.about dd{margin:.2rem 0 0}
+@media (max-width:700px){.about .cols{grid-template-columns:1fr}}
+</style>
+<section class="about" id="background">
+  <div class="wrap">
+    <h2 class="sec-title">Background</h2>
+    <div class="cols">
+      <p>I came to data science through research: I like finding out what is actually true, and I enjoy learning continuously. Chemistry trained me to work carefully with measurements, to separate what the data shows from what I hoped it would show, and to keep notes someone else can follow. Those habits carry straight into data work, and I want to use them on problems that contribute something to society.</p>
+      <dl>
+        <dt>Education</dt>
+        <dd>BSc (Hons) Chemistry, St. Stephen's College, New Delhi, 2015 to 2018. CGPA 7.743 (73.6%).</dd>
+        <dt>Certificate</dt>
+        <dd>IBM Data Science Professional Certificate, Coursera (in progress).</dd>
+        <dt>Languages</dt>
+        <dd>English (professional), Hindi (bilingual), Malayalam (native), French (elementary).</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{padding:1rem 0 4rem}
+.contact .panel{background:var(--accent);color:#fff;border-radius:8px;padding:2rem 1.5rem}
+:root[data-theme="dark"] .contact .panel{color:#0f1a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact .panel{color:#0f1a20}}
+.contact h2{font-size:1.75rem}
+.contact p{margin-top:.5rem;max-width:36rem}
+.contact ul{list-style:none;padding:0;margin:1.25rem 0 0;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;font-family:var(--mono);font-size:.9rem}
+.contact a{color:inherit;font-weight:500}
+.contact a:focus-visible{outline-color:currentColor}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="panel">
+      <h2>Let's talk</h2>
+      <p>I am looking for an entry-level role in data analysis or data science. The fastest way to reach me is by email.</p>
+      <ul>
+        <li><a href="mailto:stephenanjali@gmail.com">stephenanjali@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/anjali-stephen-899457bb">LinkedIn</a></li>
+        <li><a href="https://github.com/stephenanjali97">GitHub</a></li>
+        <li><a href="https://www.kaggle.com/samadhiprajna">Kaggle</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:1.25rem 0;color:var(--muted);font-family:var(--mono);font-size:.8rem}
+</style>
+<footer class="foot"><div class="wrap">Anjali Stephen · Updated December 2026</div></footer>
+
+<script>
+/* Logistic regression fitted in Python on flavanoids, color intensity and proline (all 178 wines). */
+var M={mean:[2.02927,5.05809,746.893258],std:[0.996049,2.311765,314.021657],
+coef:[[1.22541,0.549715,1.748234],[0.785594,-2.014083,-1.578103],[-2.011003,1.464368,-0.170131]],
+intercept:[0.411945,0.155911,-0.567856]};
+var ids=["d-flav","d-col","d-pro"],outs=["o-flav","o-col","o-pro"];
+function predict(v){
+  var z=v.map(function(x,i){return (x-M.mean[i])/M.std[i];});
+  var logits=M.coef.map(function(c,k){return c.reduce(function(s,w,i){return s+w*z[i];},M.intercept[k]);});
+  var m=Math.max.apply(null,logits),e=logits.map(function(l){return Math.exp(l-m);});
+  var t=e.reduce(function(a,b){return a+b;},0);
+  return e.map(function(x){return x/t;});
+}
+function update(){
+  var v=ids.map(function(id,i){var x=parseFloat(document.getElementById(id).value);document.getElementById(outs[i]).textContent=x;return x;});
+  var p=predict(v),best=0;
+  p.forEach(function(x,i){
+    document.getElementById("f"+i).style.width=(x*100).toFixed(1)+"%";
+    document.getElementById("p"+i).textContent=Math.round(x*100)+"%";
+    if(x>p[best])best=i;
+  });
+  document.getElementById("verdict").textContent="Most likely: Cultivar "+(best+1)+" ("+Math.round(p[best]*100)+"%)";
+}
+ids.forEach(function(id){document.getElementById(id).addEventListener("input",update);});
+Array.prototype.forEach.call(document.querySelectorAll("#wine-demo .presets button"),function(b){
+  b.addEventListener("click",function(){
+    b.getAttribute("data-v").split(",").forEach(function(x,i){document.getElementById(ids[i]).value=x;});
+    update();
+  });
+});
+update();
+</script>
+</body>
+</html>

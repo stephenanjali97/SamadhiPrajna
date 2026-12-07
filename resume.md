@@ -36,6 +36,18 @@ In progress
 - A linear model performed best: R-squared of about 0.48 under repeated cross-validation and an average error of 41 points, against 66 for guessing the average.
 - Python, pandas, scikit-learn, matplotlib, seaborn.
 
+**Heart Disease Classification** (based on the Zero To Mastery machine learning course)
+
+- Predicted the presence of heart disease for 303 patients from 13 clinical measurements.
+- Compared logistic regression, k-nearest neighbours and a random forest, tuned them with randomized and grid search, and evaluated with ROC/AUC, a confusion matrix and cross-validated precision, recall and F1. Tuned logistic regression reached 88.5% test accuracy and about 85% cross-validated accuracy.
+- Python, pandas, scikit-learn, matplotlib, seaborn.
+
+**Flavours and Food Pairing** (based on an IBM Data Science Professional Certificate lab)
+
+- Predicted a recipe's cuisine (Korean, Japanese, Chinese, Thai or Indian) from which ingredients it uses.
+- Cleaned and standardized a recipe dataset with pandas, profiled each cuisine's signature ingredients, and trained a decision tree evaluated on a balanced held-out test set; cumin and roasted sesame seed were the strongest signals.
+- Python, pandas, scikit-learn, matplotlib.
+
 ## Independent Study
 
 **Self-directed learning in data science**, 2018 – present
