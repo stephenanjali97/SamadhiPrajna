@@ -29,6 +29,7 @@ The first numbers come from one split, so I tested whether they hold up.
 - It shows the three cultivars are chemically distinguishable here. It does not show why.
 
 ## Run it
+Open [`wine-chemistry-analysis.ipynb`](wine-chemistry-analysis.ipynb) in Jupyter and run all cells, or run the scripts:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
 python analysis.py
@@ -36,6 +37,7 @@ python analysis.py
 Charts are saved to `figures/` and a text summary to `results.txt`.
 
 ## Files
+- [`wine-chemistry-analysis.ipynb`](wine-chemistry-analysis.ipynb): the whole analysis and checks as a Jupyter notebook, with explanations and charts
 - `analysis.py`: the whole analysis, with comments
 - `checks.py`: repeated cross-validation and a label-shuffle test, output in `checks.txt`
 - `figures/`: correlation heatmap, best separating measurements, confusion matrix, feature importance

@@ -27,6 +27,7 @@ The 0.49 comes from one train/test split, so I tested whether it was a lucky one
 - The data is old, small and bundled for teaching. This is a practice project on modelling, not a medical finding.
 
 ## Run it
+Open [`diabetes-progression-regression.ipynb`](diabetes-progression-regression.ipynb) in Jupyter and run all cells, or run the scripts:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
 python analysis.py
@@ -34,6 +35,7 @@ python analysis.py
 Charts are saved to `figures/` and a text summary to `results.txt`.
 
 ## Files
+- [`diabetes-progression-regression.ipynb`](diabetes-progression-regression.ipynb): the whole analysis and checks as a Jupyter notebook, with explanations and charts
 - `analysis.py`: the whole analysis, with comments
 - `checks.py`: repeated cross-validation and 50 random splits, output in `checks.txt`
 - `figures/`: target distribution, correlations, predicted vs actual, ridge coefficients
