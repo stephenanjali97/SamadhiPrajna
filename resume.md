@@ -1,7 +1,9 @@
 # Anjali Stephen
  · stephenanjali@gmail.com
 
-LinkedIn: www.linkedin.com/in/anjali-stephen-899457bb · GitHub: github.com/stephenanjali97/SamadhiPrajna · Kaggle: kaggle.com/samadhiprajna · Portfolio: stephenanjali97.github.io
+LinkedIn: www.linkedin.com/in/anjali-stephen-899457bb 
+GitHub: github.com/stephenanjali97/SamadhiPrajna 
+Kaggle: kaggle.com/samadhiprajna · Portfolio: stephenanjali97.github.io
 
 ## Summary
 
