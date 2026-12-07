@@ -11,7 +11,7 @@ Analyses built around a question, with code, charts and a plain statement of the
 | [Wine Chemistry Analysis](projects/wine-chemistry-analysis) | Can the chemistry of a wine tell us which grape cultivar it came from? | Python, pandas, scikit-learn |
 | [Predicting Diabetes Progression](projects/diabetes-progression-regression) | How much progression can ten baseline measurements predict? | Python, pandas, scikit-learn |
 
-Each folder has its own README, an `analysis.py` that reproduces everything, and the charts.
+Each folder has its own README, a Jupyter notebook that walks through the analysis, an `analysis.py` that reproduces everything, and the charts.
 
 ## Coursework
 
